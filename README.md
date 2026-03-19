@@ -158,4 +158,8 @@ Contributions are welcome. You can:
 
 ## License
 
-This repository is for learning, documentation, and internal DevOps practices.
+This repository is for learning and internal reference by SREs, Platform, and DevOps engineers, providing Terraform best practices and workflows.
+
+## Author 
+
+- Eknatha Reddy Puli
